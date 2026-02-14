@@ -1,0 +1,23 @@
+.breadcrumb {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #0066cc;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.separator {
+  margin: 0 8px;
+  color: #888;
+}
+
+.current {
+  font-weight: 600;
+  color: #333;
+}
